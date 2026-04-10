@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="popup.css" />
+  <title>Substack Transcript</title>
+</head>
+<body>
+  <div class="header">
+    <img src="../icons/icon-32.png" class="logo" alt="" />
+    <span class="title">Substack Transcript</span>
+    <button class="settings-btn" id="openSettings" title="Settings">⚙️</button>
+  </div>
+
+  <div class="buttons">
+    <button class="action-btn" id="btnTranscript" data-type="transcript">
+      <span class="btn-icon">📄</span>
+      <div class="btn-text">
+        <span class="btn-label">Transcript</span>
+        <span class="btn-sub">Full text with timestamps · .txt</span>
+      </div>
+    </button>
+
+    <button class="action-btn needs-key" id="btnConcise" data-type="concise">
+      <span class="btn-icon">📋</span>
+      <div class="btn-text">
+        <span class="btn-label">Concise Summary</span>
+        <span class="btn-sub">Key points per topic · .md</span>
+      </div>
+      <span class="lock-icon" title="Add API key in ⚙️ Settings">🔒</span>
+    </button>
+
+    <button class="action-btn needs-key" id="btnDetailed" data-type="detailed">
+      <span class="btn-icon">📝</span>
+      <div class="btn-text">
+        <span class="btn-label">Detailed Summary</span>
+        <span class="btn-sub">Deep breakdown per topic · .md</span>
+      </div>
+      <span class="lock-icon" title="Add API key in ⚙️ Settings">🔒</span>
+    </button>
+
+    <button class="action-btn needs-key" id="btnMagazine" data-type="magazine">
+      <span class="btn-icon">🗞️</span>
+      <div class="btn-text">
+        <span class="btn-label">Magazine Q&amp;A</span>
+        <span class="btn-sub">Polished interview for publication · .md</span>
+      </div>
+      <span class="lock-icon" title="Add API key in ⚙️ Settings">🔒</span>
+    </button>
+
+    <button class="action-btn needs-key" id="btnLongread" data-type="longread">
+      <span class="btn-icon">📰</span>
+      <div class="btn-text">
+        <span class="btn-label">Long Read</span>
+        <span class="btn-sub">Full-depth feature · ~1 page per 10 min · .md</span>
+      </div>
+      <span class="lock-icon" title="Add API key in ⚙️ Settings">🔒</span>
+    </button>
+  </div>
+
+  <div class="status" id="status"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
